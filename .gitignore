@@ -1,0 +1,27 @@
+.DS_Store
+
+# Environment and credentials
+.env
+.env.*
+*.key
+*.pem
+*token*
+*secret*
+auth.json
+codex_oauth_auth.json
+
+# Local handoff evidence that may contain project details
+docs/handoff/current.diff
+docs/handoff/git_status.txt
+docs/handoff/diff_stat.txt
+
+# Local test and temporary outputs
+work/
+outputs/
+handoffskill-test/
+codex-handoff-skill-release/
+
+# Editor and cache noise
+.idea/
+.vscode/
+__pycache__/
