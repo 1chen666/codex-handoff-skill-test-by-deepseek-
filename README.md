@@ -1,5 +1,7 @@
 # codex-model-handoff
 
+[中文说明](README.zh-CN.md)
+
 `codex-model-handoff` is a Codex skill for explicit, file-based handoff workflows between planning/review models and execution models.
 
 The skill is designed for workflows where one model handles planning, architecture decisions, and review, while another model handles bounded implementation. It keeps task state in local project files under `docs/handoff/` so the next model can recover context without relying on chat history.
